@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Georgia", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#E4E3E0] text-[#141414] antialiased selection:bg-[#141414] selection:text-[#E4E3E0];
+  }
+
+  .header-serif {
+    @apply font-serif italic text-[11px] tracking-wider uppercase opacity-60;
+  }
+
+  .data-mono {
+    @apply font-mono text-[11px] uppercase;
+  }
+
+  .brutalist-card {
+    @apply bg-white border border-[#141414] shadow-[4px_4px_0px_#141414];
+  }
+
+  .brutalist-button {
+    @apply bg-[#141414] text-[#E4E3E0] font-bold uppercase tracking-widest text-sm hover:opacity-90 transition-all active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-[#E4E3E0];
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-[#141414];
+  }
+}
+

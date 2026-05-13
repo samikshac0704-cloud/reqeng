@@ -1,0 +1,6 @@
+{
+  "name": "AutoReq Classifier",
+  "description": "AI-powered tool for classifying automotive requirements into System, Software, Functional, and Non-Functional levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
